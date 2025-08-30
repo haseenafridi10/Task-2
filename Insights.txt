@@ -1,0 +1,2 @@
+I have implemented the navbar basics so far and implemented all efects i.e hover, gradient background color using tailwind
+will see the rest in future
